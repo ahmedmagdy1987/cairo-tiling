@@ -10,15 +10,15 @@ The pentagonal paving named after Cairo's pavements, as a family of floors with 
 
 Start with a square grid. In every cell draw a short segment through the centre, horizontal and vertical in alternation, and join each end to its two nearest corners. Rub out the grid. What is left is a Cairo tiling.
 
-Let `a` be half the length of that segment, in cells. As `a` goes from 0 to ½ the same drawing passes through five floors worth naming:
+Let `a` be half the length of that segment, in cells. As `a` goes from 0 to 1/2 the same drawing passes through five floors worth naming:
 
 | Squares | Snub-square dual | Equilateral | Cairo paving | Basket-weave |
 | :-: | :-: | :-: | :-: | :-: |
-| ![](docs/squares.svg) | ![](docs/snubDual.svg) | ![](docs/equilateral.svg) | ![](docs/paving.svg) | ![](docs/basketWeave.svg) |
-| `a = 0` | `a = ½ − √3/6` | `a = (√7 − 1)/6` | `a = ⅓` | `a = ½` |
+| <img src="docs/squares.svg" width="120" alt="Squares standing on their corners"> | <img src="docs/snubDual.svg" width="120" alt="Pentagons with one short side"> | <img src="docs/equilateral.svg" width="120" alt="Pentagons with five equal sides"> | <img src="docs/paving.svg" width="120" alt="The Cairo paving pentagons"> | <img src="docs/basketWeave.svg" width="120" alt="Pairs of bricks, alternately upright and flat"> |
+| 0 | 1/2 − √3/6 | (√7 − 1)/6 | 1/3 | 1/2 |
 | the segment vanishes | angles of 90° and 120°, shortest outline | five equal sides | every edge lines up with others | bricks, two to a cell |
 
-The [Wikipedia article](https://en.wikipedia.org/wiki/Cairo_pentagonal_tiling) covers the three in the middle and where the paving has been seen. It gives the paving tile as (±2, 0), (±3, 3), (0, 4); `a = ⅓` scaled by six is that same pentagon, and a test holds it there.
+The [Wikipedia article](https://en.wikipedia.org/wiki/Cairo_pentagonal_tiling) covers the three in the middle and where the paving has been seen. It gives the paving tile as (±2, 0), (±3, 3), (0, 4); `a` = 1/3 scaled by six is that same pentagon, and a test holds it there.
 
 ## How it is drawn
 
@@ -33,7 +33,7 @@ It can be paused, idles when the tab is hidden, stays still under `prefers-reduc
 
 ## Code
 
-| | |
+| File | What it holds |
 | --- | --- |
 | [`src/tiling.js`](src/tiling.js) | the geometry, with no drawing in it |
 | [`src/shader.js`](src/shader.js) | the floor |
