@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cairo tiling: one parameter, five floors</title>
+<meta name="description" content="The Cairo pentagonal tiling as a one-parameter family, drawn per pixel in a single WebGL2 shader.">
+<meta name="theme-color" content="#050914">
+<meta property="og:title" content="Cairo tiling: one parameter, five floors">
+<meta property="og:description" content="The pentagonal paving named after Cairo, as a one-parameter family in a single WebGL2 shader.">
+<meta property="og:image" content="https://ahmedmagdy1987.github.io/cairo-tiling/preview.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-3.6 -.6 7.2 5.2'%3E%3Cpath fill='%231f4fc4' d='M-2 0H2L3 3 0 4-3 3z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="src/main.js"></script>
+</head>
+<body>
+<canvas id="view" role="img" aria-label="A floor of glazed blue pentagonal tiles. The tiles tip under the pointer and change shape with the slider."></canvas>
+<p class="fallback"><span>This piece needs WebGL2. <a href="https://github.com/ahmedmagdy1987/cairo-tiling#readme">The write-up</a> shows the five forms as still drawings.</span></p>
+<header>
+  <h1>Cairo tiling</h1>
+  <a href="https://github.com/ahmedmagdy1987/cairo-tiling">How it works</a>
+  <button type="button" id="pause">Pause</button>
+</header>
+<section class="panel" aria-label="Shape of the tiles">
+  <p id="caption" aria-live="polite"></p>
+  <input id="form" type="range" min="0" max="0.5" step="0.001" value="0.333" aria-label="Half-length of the segment in each cell">
+  <div class="names">
+    <button type="button" data-form="squares">Squares</button>
+    <button type="button" data-form="snubDual">Snub-square dual</button>
+    <button type="button" data-form="equilateral">Equilateral</button>
+    <button type="button" data-form="paving">Cairo paving</button>
+    <button type="button" data-form="basketWeave">Basket-weave</button>
+  </div>
+</section>
+</body>
+</html>

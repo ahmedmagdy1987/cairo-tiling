@@ -1,0 +1,19 @@
+{
+  "name": "cairo-tiling",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Cairo pentagonal tiling as a one-parameter family, drawn per pixel in one WebGL2 shader.",
+  "license": "MIT",
+  "author": "Ahmed Magdy",
+  "type": "module",
+  "exports": "./src/tiling.js",
+  "scripts": {
+    "test": "node --test",
+    "types": "tsc",
+    "docs": "node scripts/forms.mjs docs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^7.1.2"
+  }
+}

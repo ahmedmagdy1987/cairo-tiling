@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+<clipPath id="c"><rect width="180" height="180" rx="5"/></clipPath>
+<g clip-path="url(#c)" stroke="#dfe6f7" stroke-width="2.5" stroke-linejoin="round">
+<path fill="#12309a" d="M-60 240L-30 240L0 240L0 210L-60 210z"/>
+<path fill="#0c1f66" d="M-60 240L-60 210L-60 180L-90 180L-90 240z"/>
+<path fill="#2459d0" d="M0 240L0 270L60 270L60 240L30 240z"/>
+<path fill="#3f78ec" d="M0 240L30 240L30 180L0 180L0 210z"/>
+<path fill="#12309a" d="M60 240L90 240L120 240L120 210L60 210z"/>
+<path fill="#0c1f66" d="M60 240L60 210L60 180L30 180L30 240z"/>
+<path fill="#2459d0" d="M120 240L120 270L180 270L180 240L150 240z"/>
+<path fill="#3f78ec" d="M120 240L150 240L150 180L120 180L120 210z"/>
+<path fill="#12309a" d="M180 240L210 240L240 240L240 210L180 210z"/>
+<path fill="#0c1f66" d="M180 240L180 210L180 180L150 180L150 240z"/>
+<path fill="#2459d0" d="M-60 180L-60 210L0 210L0 180L-30 180z"/>
+<path fill="#3f78ec" d="M-60 180L-30 180L-30 120L-60 120L-60 150z"/>
+<path fill="#12309a" d="M0 180L30 180L60 180L60 150L0 150z"/>
+<path fill="#0c1f66" d="M0 180L0 150L0 120L-30 120L-30 180z"/>
+<path fill="#2459d0" d="M60 180L60 210L120 210L120 180L90 180z"/>
+<path fill="#3f78ec" d="M60 180L90 180L90 120L60 120L60 150z"/>
+<path fill="#12309a" d="M120 180L150 180L180 180L180 150L120 150z"/>
+<path fill="#0c1f66" d="M120 180L120 150L120 120L90 120L90 180z"/>
+<path fill="#2459d0" d="M180 180L180 210L240 210L240 180L210 180z"/>
+<path fill="#3f78ec" d="M180 180L210 180L210 120L180 120L180 150z"/>
+<path fill="#12309a" d="M-60 120L-30 120L0 120L0 90L-60 90z"/>
+<path fill="#0c1f66" d="M-60 120L-60 90L-60 60L-90 60L-90 120z"/>
+<path fill="#2459d0" d="M0 120L0 150L60 150L60 120L30 120z"/>
+<path fill="#3f78ec" d="M0 120L30 120L30 60L0 60L0 90z"/>
+<path fill="#12309a" d="M60 120L90 120L120 120L120 90L60 90z"/>
+<path fill="#0c1f66" d="M60 120L60 90L60 60L30 60L30 120z"/>
+<path fill="#2459d0" d="M120 120L120 150L180 150L180 120L150 120z"/>
+<path fill="#3f78ec" d="M120 120L150 120L150 60L120 60L120 90z"/>
+<path fill="#12309a" d="M180 120L210 120L240 120L240 90L180 90z"/>
+<path fill="#0c1f66" d="M180 120L180 90L180 60L150 60L150 120z"/>
+<path fill="#2459d0" d="M-60 60L-60 90L0 90L0 60L-30 60z"/>
+<path fill="#3f78ec" d="M-60 60L-30 60L-30 0L-60 0L-60 30z"/>
+<path fill="#12309a" d="M0 60L30 60L60 60L60 30L0 30z"/>
+<path fill="#0c1f66" d="M0 60L0 30L0 0L-30 0L-30 60z"/>
+<path fill="#2459d0" d="M60 60L60 90L120 90L120 60L90 60z"/>
+<path fill="#3f78ec" d="M60 60L90 60L90 0L60 0L60 30z"/>
+<path fill="#12309a" d="M120 60L150 60L180 60L180 30L120 30z"/>
+<path fill="#0c1f66" d="M120 60L120 30L120 0L90 0L90 60z"/>
+<path fill="#2459d0" d="M180 60L180 90L240 90L240 60L210 60z"/>
+<path fill="#3f78ec" d="M180 60L210 60L210 0L180 0L180 30z"/>
+<path fill="#12309a" d="M-60 0L-30 0L0 0L0 -30L-60 -30z"/>
+<path fill="#0c1f66" d="M-60 0L-60 -30L-60 -60L-90 -60L-90 0z"/>
+<path fill="#2459d0" d="M0 0L0 30L60 30L60 0L30 0z"/>
+<path fill="#3f78ec" d="M0 0L30 0L30 -60L0 -60L0 -30z"/>
+<path fill="#12309a" d="M60 0L90 0L120 0L120 -30L60 -30z"/>
+<path fill="#0c1f66" d="M60 0L60 -30L60 -60L30 -60L30 0z"/>
+<path fill="#2459d0" d="M120 0L120 30L180 30L180 0L150 0z"/>
+<path fill="#3f78ec" d="M120 0L150 0L150 -60L120 -60L120 -30z"/>
+<path fill="#12309a" d="M180 0L210 0L240 0L240 -30L180 -30z"/>
+<path fill="#0c1f66" d="M180 0L180 -30L180 -60L150 -60L150 0z"/>
+</g></svg>
